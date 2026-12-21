@@ -517,7 +517,7 @@
       "title": "Lawn lene se pehle ye 3 cheezein check karein",
       "status": "pending_approval",
       "blockers": [],
-      "asset_dir": "/home/user/lawn-agency/Content/2026-12-21/Post-1"
+      "asset_dir": "/home/runner/work/lawn-agency/lawn-agency/Content/2026-12-21/Post-1"
     },
     {
       "id": 2,
@@ -529,7 +529,7 @@
         "No real product photos for SAMPLE-EMB-004. Product videos must use the brand's own photos",
         "No product page link for SAMPLE-EMB-004"
       ],
-      "asset_dir": "/home/user/lawn-agency/Content/2026-12-21/Post-2"
+      "asset_dir": "/home/runner/work/lawn-agency/lawn-agency/Content/2026-12-21/Post-2"
     }
   ]
 }
