@@ -1,0 +1,37 @@
+{
+  "_notice": "Public web evidence gathered 2026-12-21. Instagram, Facebook and TikTok posts and their view/like counts could not be read without platform access, so no social metrics are included. Retail pages show strategy, not performance.",
+  "collected_at": "2026-12-21",
+  "competitors": [
+    {"brand": "Sapphire", "handle": "@sapphirepakistan",
+     "sources": [
+       {"url": "https://sapphire-online.com/collections/unstitched-winter", "accessed": "2026-12-21", "type": "brand store",
+        "findings": ["Large unstitched winter range: about 515 listings, mostly 3-piece (500) vs 2-piece (15)",
+                     "Most listings are embroidered (about 420) vs printed (about 95)",
+                     "Range grouped into named concepts (Sukoon, Andaaz, Raunak)",
+                     "Product names follow 'pieces + technique + fabric + colour' (e.g. '3 Piece Printed Light Khaddar Suit, Dusty Rose')",
+                     "No product discount banner seen on this page; shipping-rate banner instead"]},
+       {"url": "https://sapphire-online.com/pages/inside-sapphire-styling-studio.html", "accessed": "2026-12-21", "type": "brand editorial",
+        "findings": ["Editorial event recap: photo-led storytelling about self-expression and confidence",
+                     "Uses celebrities and creators (Sanam Saeed, Meerub and others) to lend credibility",
+                     "Every editorial ends in a 'Shop' link to unstitched and ready-to-wear collections"]}]},
+    {"brand": "Gul Ahmed", "handle": "@gulahmedfashion",
+     "sources": [
+       {"url": "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026", "accessed": "2026-12-21", "type": "brand blog (SEO guide)",
+        "findings": ["Publishes long SEO buying guides ('Lawn Collection 2026: A Complete Guide') with FAQ sections",
+                     "Explains price tiers openly: entry PKR 2,500-4,500, mid PKR 4,500-9,000",
+                     "Multiple sub-lines per season (Volume 2, Freesia, Chunri, Noir Blanc)",
+                     "Season launches in March with later drops through the summer"]},
+       {"url": "https://www.brandsynario.com/lifestyle/fashion/gulahmeds-flat-40-off-sale-on-its-winter-collection-is-something-you-cant-miss/", "accessed": "2026-12-21", "type": "press (2022, background)",
+        "findings": ["Historic pattern: flat 40% end-of-season winter sale in January, promoted via press and online store"]}]},
+    {"brand": "Khaadi", "handle": "@khaadiofficial",
+     "sources": [
+       {"url": "https://nainpreet.com/collections/khaadi", "accessed": "2026-12-21", "type": "third-party stockist (not Khaadi's own site)",
+        "findings": ["Season-named capsule drops ('Velvet Evening \u201926', 'Basics: Style Swap \u201926', 'New In \u201926')",
+                     "Mostly stitched pieces in this stockist's range; unstitched is a small share",
+                     "Basics positioned as mix-and-match separates (kurtas, pants)"]}]},
+    {"brand": "Alkaram (reference)", "handle": "@alkaramstudio",
+     "sources": [
+       {"url": "https://www.alkaramstudio.com/blogs/pages/best-printed-lawn-suits-designs-in-pakistan", "accessed": "2026-12-21", "type": "brand blog",
+        "findings": ["SEO blog content on print trends and buying tips", "Site-wide flat 30-40% sale banners"]}]}
+  ]
+}

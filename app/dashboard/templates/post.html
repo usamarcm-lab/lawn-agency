@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% block body %}
+{% if msg %}<div class="msg">{{msg}}</div>{% endif %}
+<p><a href="/?d={{p.post_date}}">← {{p.post_date}}</a></p>
+<h1>{{p.title}}</h1><span class="tag {{p.status}}">{{p.status}}</span> <span class="muted">revision {{p.revision}} · {{p.post_type}}</span>
+{% for b in p.blockers %}<div class="blk">{{b}}</div>{% endfor %}
+{% set prod = p.content.get('production', {}) %}
+<div class="grid"><div class="card"><h3>Video</h3>{% if prod.get('video') %}<video class="vid" src="/posts/{{p.id}}/video.mp4" controls playsinline></video>
+<p class="muted">{{prod.duration_s}} s · {{prod.resolution}} · music: {{prod.music}} · real product photos: {{'yes' if prod.uses_real_product_photos else 'no'}}</p>{% else %}<p class="muted">Not rendered yet.</p>{% endif %}
+<p><b>Voiceover:</b> {{prod.get('voiceover',{}).get('status','not generated')}}<br>
+<span class="muted">ElevenLabs estimate: {{prod.get('voiceover',{}).get('estimate',{}).get('total_credits','?')}} credits ({{prod.get('voiceover',{}).get('estimate',{}).get('model','')}}, {{prod.get('voiceover',{}).get('estimate',{}).get('characters','?')}} characters)</span></p></div>
+<div class="card"><h3>Cover</h3><img class="thumb" src="/posts/{{p.id}}/thumbnail.png"></div></div>
+<div class="grid">
+<div class="card"><h3>Brief</h3><table>
+{% for k in ['objective','target_audience','concept','hook','voiceover_language','cta','expected_customer_action','trend_used'] %}
+<tr><th>{{k|replace('_',' ')|title}}</th><td>{{p.content[k]}}</td></tr>{% endfor %}</table></div></div>
+<div class="card"><h3>Voiceover</h3><p>{{p.content.voiceover}}</p>
+<table><tr><th>Sec</th><th>Visual</th><th>On-screen</th><th>Transition</th></tr>{% for s in p.content.scenes %}
+<tr><td>{{s.seconds}}</td><td>{{s.visual}}</td><td>{{s.on_screen_text}}</td><td>{{s.transition}}</td></tr>{% endfor %}</table></div>
+<div class="card"><h3>Edit</h3><form method="post" action="/posts/{{p.id}}/edit">
+<label>Caption</label><textarea name="caption" rows="8">{{p.caption}}</textarea>
+<label>Hashtags</label><input name="hashtags" value="{{p.hashtags|join(' ')}}">
+<label>Publish time (PKT)</label><input name="scheduled_time" value="{{p.scheduled_time}}">
+<label>Dashboard token</label><input name="token" type="password"><br><br><button class="alt">Save revision</button></form></div>
+<div class="grid"><div class="card"><h3>Approve</h3><form method="post" action="/posts/{{p.id}}/approve">
+<p class="muted">Type <b>{{phrase}}</b> to approve. Posts with blockers cannot be approved.</p>
+<input name="phrase" placeholder="{{phrase}}"><input name="token" type="password" placeholder="Dashboard token"><br><br><button>Approve</button></form></div>
+<div class="card"><h3>Request changes</h3><form method="post" action="/posts/{{p.id}}/request-changes">
+<textarea name="note" rows="3"></textarea><input name="token" type="password" placeholder="Dashboard token"><br><br><button class="alt">Send back</button></form>
+{% for n in p.content.get('change_requests', []) %}<p class="muted">• {{n}}</p>{% endfor %}</div></div>
+{% endblock %}

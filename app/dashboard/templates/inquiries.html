@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}<h1>Customer inquiries</h1>
+<p class="muted">Replies are drafts. Nothing is sent until you approve it, and only public comment replies are sent.</p>
+{% for q in rows %}<div class="card"><b>@{{q.author_handle}}</b> on {{q.platform}} · <span class="tag">{{q.category}}</span>
+{% if q.high_intent %}<span class="tag pending_approval">high intent</span>{% endif %} <span class="tag {{'ok' if q.reply_status=='sent' else ''}}">{{q.reply_status}}</span>
+<p>“{{q.text}}”</p><form method="post" action="/inquiries/{{q.id}}"><textarea name="draft_reply" rows="2">{{q.draft_reply}}</textarea>
+<input name="token" type="password" placeholder="Dashboard token"><br><br><button name="action" value="approve">Approve reply</button> <button class="alt" name="action" value="draft">Save as draft</button></form></div>
+{% else %}<div class="card">No inquiries yet. They appear once posts are live and the engagement job runs.</div>{% endfor %}{% endblock %}

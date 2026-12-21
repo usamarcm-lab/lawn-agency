@@ -1,0 +1,27 @@
+{
+  "brand_name": "My Clothing Brand",
+  "brand_name_is_placeholder": true,
+  "category": "Women's unstitched lawn and fabrics",
+  "market": "Pakistan",
+  "positioning": "Affordable Premium",
+  "price_range_pkr": [2500, 5000],
+  "personality": ["elegant", "feminine", "modern", "trustworthy", "stylish", "affordable"],
+  "languages": ["English", "Roman Urdu"],
+  "audience": ["Women 18-40", "University students", "Working women", "Housewives", "Fashion-conscious, value-seeking buyers"],
+  "sales_channels": {
+    "instagram": "https://instagram.com/REPLACE_ME",
+    "facebook": "https://facebook.com/REPLACE_ME",
+    "website": "https://REPLACE_ME",
+    "whatsapp": "https://wa.me/92XXXXXXXXXX"
+  },
+  "colors": {"primary": "#7A2E4D", "accent": "#C9A46A", "background": "#FBF6F1", "text": "#2B1B22"},
+  "fonts": {"heading": "DejaVuSerif-Bold", "body": "DejaVuSans"},
+  "logo_path": null,
+  "rules": {
+    "never_invent_prices": true,
+    "never_offer_discounts_without_approval": true,
+    "never_promise_delivery_dates": true,
+    "no_paid_ads_by_default": true,
+    "no_fake_engagement": true
+  }
+}

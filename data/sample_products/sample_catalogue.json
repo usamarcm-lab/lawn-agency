@@ -1,0 +1,25 @@
+{
+  "_notice": "SAMPLE DATA FOR TESTING ONLY. These are not real products. Replace with the brand's verified catalogue (photos, prices, fabric composition, stock) before any product post is approved.",
+  "products": [
+    {"sku": "SAMPLE-3PC-001", "name": "Sample Mint Floral 3-Piece", "pieces": 3,
+     "components": ["Printed lawn shirt", "Dyed trouser", "Printed lawn dupatta"],
+     "fabric": "Lawn (composition to be verified)", "colors": ["mint green", "ivory"],
+     "print_style": "clean floral with white space", "price_pkr": 4500, "stock": 12,
+     "product_url": null, "photos": [], "is_sample": true},
+    {"sku": "SAMPLE-2PC-002", "name": "Sample Powder Blue Geometric 2-Piece", "pieces": 2,
+     "components": ["Printed lawn shirt", "Printed lawn dupatta"],
+     "fabric": "Lawn (composition to be verified)", "colors": ["powder blue", "white"],
+     "print_style": "subtle geometric", "price_pkr": 3200, "stock": 20,
+     "product_url": null, "photos": [], "is_sample": true},
+    {"sku": "SAMPLE-3PC-003", "name": "Sample Coral Chunri 3-Piece", "pieces": 3,
+     "components": ["Printed lawn shirt", "Dyed trouser", "Chunri-print dupatta"],
+     "fabric": "Lawn (composition to be verified)", "colors": ["coral", "mustard"],
+     "print_style": "chunri / tie-dye inspired", "price_pkr": 4900, "stock": 0,
+     "product_url": null, "photos": [], "is_sample": true},
+    {"sku": "SAMPLE-EMB-004", "name": "Sample Ivory Embroidered Neckline 3-Piece", "pieces": 3,
+     "components": ["Embroidered lawn shirt front", "Printed back and sleeves", "Dyed trouser", "Lawn dupatta"],
+     "fabric": "Lawn (composition to be verified)", "colors": ["ivory", "tea pink"],
+     "print_style": "minimal neckline threadwork", "price_pkr": 5000, "stock": 6,
+     "product_url": null, "photos": [], "is_sample": true}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "timezone": "Asia/Karachi",
+  "daily_pipeline": [
+    {"time": "08:00", "step": "trend_research"},
+    {"time": "08:30", "step": "competitor_research"},
+    {"time": "09:00", "step": "customer_research"},
+    {"time": "09:30", "step": "topic_selection"},
+    {"time": "10:00", "step": "script_writing"},
+    {"time": "11:00", "step": "creative_production"},
+    {"time": "12:00", "step": "approval_package"},
+    {"time": "21:00", "step": "collect_initial_metrics"}
+  ],
+  "posts": [
+    {"slot": "post_1", "type": "discovery", "publish_time": "12:30", "platforms": ["instagram", "facebook", "youtube"]},
+    {"slot": "post_2", "type": "product_sales", "publish_time": "20:30", "platforms": ["instagram", "facebook", "youtube"]}
+  ],
+  "weekly_report": {"day": "monday", "time": "08:00"},
+  "requires_manual_approval": true
+}

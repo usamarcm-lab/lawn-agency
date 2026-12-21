@@ -1,0 +1,31 @@
+# Monday 07:36 PKT (02:36 UTC): metrics + weekly report as an issue.
+name: Weekly report
+on:
+  schedule: [{cron: "36 2 * * 1"}]
+  workflow_dispatch:
+permissions: {contents: write, issues: write}
+concurrency: {group: lawn-state, cancel-in-progress: false}
+env:
+  DATABASE_URL: sqlite:///state/lawn_agency.db
+  CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-haiku-5-5' }}
+  ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+  META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: |
+          DAY=$(TZ=Asia/Karachi date +%F)
+          [ -n "$META_PAGE_ACCESS_TOKEN" ] && python -m scripts.cli metrics || echo "No Meta token: metrics unavailable"
+          MODE=$([ -n "$ANTHROPIC_API_KEY" ] && echo --live || echo "")
+          python -m scripts.cli weekly --date $DAY $MODE
+          python -m scripts.github_issue weekly-issue $DAY
+      - run: |
+          git config user.name "lawn-agency-bot"; git config user.email "actions@users.noreply.github.com"
+          git add state Content/weekly && git commit -m "Weekly report" || true
+          git push

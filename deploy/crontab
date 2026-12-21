@@ -1,0 +1,14 @@
+# Install with: crontab deploy/crontab   (edit APP to your install path)
+# Schedules are Pakistan Standard Time. Nothing here publishes unless AUTO_PUBLISH_ENABLED=true AND the post was approved with POST IT.
+CRON_TZ=Asia/Karachi
+APP=/opt/lawn-agency
+# "Schedule daily content for 8 AM": research -> scripts -> videos -> approval queue (ready by ~08:15)
+0 8 * * *    cd $APP && .venv/bin/python -m scripts.cli daily --live >> logs/cron.log 2>&1
+# publish approved posts at their slots (12:30 and 20:30), checked every 5 minutes
+*/5 * * * *  cd $APP && .venv/bin/python -m scripts.cli publish-due >> logs/cron.log 2>&1
+# comments -> drafted replies, every 2 hours from 10:00 to 23:00
+0 10-23/2 * * * cd $APP && .venv/bin/python -m scripts.cli engagement >> logs/cron.log 2>&1
+# performance data at 21:00
+0 21 * * *   cd $APP && .venv/bin/python -m scripts.cli metrics >> logs/cron.log 2>&1
+# "Schedule weekly report every Monday morning"
+0 8 * * 1    cd $APP && .venv/bin/python -m scripts.cli weekly --live >> logs/cron.log 2>&1

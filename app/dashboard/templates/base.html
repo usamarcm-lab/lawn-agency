@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ brand.brand_name }} · Content Approvals</title>
+<style>
+:root{--p:{{brand.colors.primary}};--a:{{brand.colors.accent}};--bg:{{brand.colors.background}};--t:{{brand.colors.text}}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--t)}
+header{background:var(--p);color:#fff;padding:14px 28px;display:flex;gap:24px;align-items:center}
+header a{color:#fff;text-decoration:none;opacity:.85}header b{font-family:Georgia,serif;font-size:20px;margin-right:auto}
+main{max-width:1150px;margin:0 auto;padding:24px}
+.card{background:#fff;border-radius:12px;padding:18px 20px;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;background:#eee}
+.pending_approval{background:#fff1c9}.approved{background:#d8f3dc}.published{background:#cde4ff}.changes_requested{background:#ffd9d9}.failed{background:#ffd9d9}.ok{background:#d8f3dc}
+.blk{background:#fff4f4;border-left:4px solid #c0392b;padding:8px 12px;margin:8px 0;font-size:14px}
+table{border-collapse:collapse;width:100%}td,th{padding:6px 8px;border-bottom:1px solid #eee;text-align:left;vertical-align:top;font-size:14px}
+textarea,input{width:100%;padding:8px;border:1px solid #ccc;border-radius:8px;font:inherit}
+button{background:var(--p);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer}
+button.alt{background:#fff;color:var(--p);border:1px solid var(--p)}
+.muted{color:#777;font-size:13px}.msg{background:#fff1c9;padding:10px 14px;border-radius:8px;margin-bottom:16px}
+video.vid,img.thumb{width:100%;max-width:300px;border-radius:10px}
+</style></head><body>
+<header><b>{{ brand.brand_name }}</b><a href="/">Today</a><a href="/inquiries">Inquiries</a><a href="/reports/weekly">Weekly report</a><a href="/products">Catalogue</a><a href="/audit">Audit log</a></header>
+<main>{% block body %}{% endblock %}</main></body></html>

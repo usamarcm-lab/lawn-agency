@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block body %}<h1>Product catalogue</h1>
+<div class="card"><table><tr><th>SKU</th><th>Name</th><th>Pieces</th><th>Colours</th><th>Price</th><th>Stock</th><th>Photos</th><th>Status</th></tr>
+{% for p in products %}<tr><td>{{p.sku}}</td><td>{{p.name}}</td><td>{{p.pieces}}</td><td>{{p.colors|join(', ')}}</td>
+<td>{{ 'PKR %s'|format(p.price_pkr) if p.price_pkr else 'not verified' }}</td><td>{{p.stock}}</td><td>{{p.photos|length}}</td>
+<td>{% if p.is_sample %}<span class="tag failed">SAMPLE</span>{% elif p.verified_by_owner %}<span class="tag ok">verified</span>{% else %}<span class="tag pending_approval">unverified</span>{% endif %}</td></tr>{% endfor %}</table></div>{% endblock %}

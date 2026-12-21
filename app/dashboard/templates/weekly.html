@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}<h1>Weekly report</h1>
+{% if r %}<p class="muted">{{r.week}} · generated {{d}}</p><div class="card"><table>
+{% for k, v in r.totals.items() %}<tr><th>{{k|replace('_',' ')|title}}</th><td>{{ 'unavailable' if v is none else v }}</td></tr>{% endfor %}
+<tr><th>Inquiries</th><td>{{r.whatsapp_and_comment_inquiries}}</td></tr><tr><th>Orders confirmed / delivered</th><td>{{r.orders.confirmed}} / {{r.orders.delivered}}</td></tr>
+<tr><th>Best post</th><td>{{r.best_post.title if r.best_post else 'not enough data'}}</td></tr><tr><th>Lowest post</th><td>{{r.lowest_post.title if r.lowest_post else 'not enough data'}}</td></tr></table></div>
+<div class="card"><h3>Next week</h3><ol>{% for x in r.recommendations %}<li>{{x}}</li>{% endfor %}</ol></div>
+{% else %}<div class="card">No weekly report yet. Run <code>python -m scripts.cli weekly</code>.</div>{% endif %}{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% block body %}
+<h1>Daily content · {{ day }}</h1>
+{% if dates %}<p class="muted">Other days: {% for d in dates %}<a href="/?d={{d}}">{{d}}</a> {% endfor %}</p>{% endif %}
+<div class="card"><h3>Pipeline progress</h3><table><tr><th>Agent</th><th>Mode</th><th>Status</th><th>Tokens in/out</th><th>Error</th></tr>
+{% for r in runs %}<tr><td>{{r.agent}}</td><td>{{r.mode}}</td><td><span class="tag {{r.status}}">{{r.status}}</span></td><td>{{r.input_tokens}} / {{r.output_tokens}}</td><td>{{r.error or ''}}</td></tr>
+{% else %}<tr><td colspan=5>No runs for this day yet.</td></tr>{% endfor %}</table></div>
+<div class="grid">{% for p in posts %}<div class="card">
+<img class="thumb" src="/posts/{{p.id}}/thumbnail.png" alt="cover"><h3><a href="/posts/{{p.id}}">{{p.slot|replace('_',' ')|title}} · {{p.title}}</a></h3>
+<span class="tag {{p.status}}">{{p.status}}</span> <span class="muted">{{p.post_type}} · {{p.scheduled_time}} PKT · {{p.platforms|join(', ')}}</span>
+{% for b in p.blockers %}<div class="blk">{{b}}</div>{% endfor %}</div>{% endfor %}</div>
+{% if trends %}<div class="card"><h3>Trend report</h3>
+<table><tr><th>Trend</th><th>Evidence</th><th>Sources</th></tr>{% for t in trends.trends %}
+<tr><td><b>{{t.name}}</b><br><span class="muted">{{'Verified' if t.verified else 'Prediction'}}</span></td><td>{{t.evidence}}<br><i>Opportunity:</i> {{t.content_opportunity}}</td>
+<td>{% for u in t.source_urls %}<a href="{{u}}" target="_blank">{{ u.split('/')[2] }}</a><br>{% endfor %}</td></tr>{% endfor %}</table>
+<p><b>Colours:</b> {% for c in trends.colors %}{{c.value}}{{', ' if not loop.last}}{% endfor %} · <b>Prints:</b> {% for c in trends.prints %}{{c.value}}{{', ' if not loop.last}}{% endfor %}</p>
+<p><b>Predictions (not verified):</b> {{ trends.predictions|join(' ') }}</p>
+<p class="muted"><b>Unavailable:</b> {{ trends.unavailable_data|join('; ') }}</p></div>{% endif %}
+{% if competitors %}<div class="card"><h3>Competitor intelligence</h3>
+{% for i in competitors.insights %}<p>• {{i.insight}}</p>{% endfor %}<h4>Our openings</h4><table><tr><th>Gap</th><th>Our move</th></tr>
+{% for g in competitors.gaps %}<tr><td>{{g.gap}}</td><td>{{g.our_move}}</td></tr>{% endfor %}</table>
+<p class="muted"><b>Unavailable:</b> {{competitors.unavailable_metrics|join('; ')}}</p></div>{% endif %}
+{% if customers %}<div class="card"><h3>Customer insights</h3><div class="grid">{% for p in customers.personas %}
+<div><b>{{p.name}}</b> ({{p.age}})<br><span class="muted">{{p.situation}}</span><br>Wants: {{p.wants}}<br>Worries: {{p.worries}}<br>Budget: PKR {{p.budget_pkr}}</div>{% endfor %}</div>
+<h4>Objections</h4>{% for o in customers.objections %}<p>• {{o.objection}} <span class="muted">({% for u in o.source_urls %}<a href="{{u}}" target="_blank">{{u.split('/')[2]}}</a> {% endfor %})</span></p>{% endfor %}
+<p class="muted">Inquiries last {{customers.inquiry_summary.window_days}} days: {{customers.inquiry_summary.total}} ({{customers.inquiry_summary.high_intent}} high intent)</p></div>{% endif %}
+{% endblock %}
