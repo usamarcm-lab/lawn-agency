@@ -34,6 +34,9 @@ def approval_markdown(day: str, run_id: str) -> str:
     t, c, cu = pkg["trends"], pkg.get("competitors") or {}, pkg.get("customers") or {}
     out = [f"<!-- lawn-date: {day} run: {run_id} -->",
            f"Videos, covers and captions: [download from this run]({server}/{repo}/actions/runs/{run_id}) (artifact `content-{day}`).", ""]
+    if t.get("_mode") == "offline":
+        out.append(f"> ⚠️ Live research is off (no ANTHROPIC_API_KEY secret), so this repeats saved research from "
+                   f"{t.get('_evidence_file', 'an earlier day')}. Add the secret to get fresh research every morning.")
     for w in (t.get("_warning"), c.get("_warning"), cu.get("_warning")):
         if w:
             out.append(f"> ⚠️ {w}")
