@@ -1,0 +1,71 @@
+{
+  "post_type": "product_sales",
+  "title": "Asal roshni mein: Sample Ivory Embroidered Neckline 3-Piece",
+  "objective": "Turn viewers into WhatsApp / website inquiries by proving what arrives matches what is shown.",
+  "target_audience": "Value-seeking women 22-40 who want a premium look within PKR 5,000",
+  "concept": "Unfiltered unboxing in natural light: every piece shown, print close-up, honest colour note.",
+  "hook": "Filter nahi, asal roshni. Dekhiye parcel mein sach mein kya aata hai.",
+  "script": "Filter nahi, asal roshni. Ye hai hamara Sample Ivory Embroidered Neckline 3-Piece. Is 3-piece suit mein aata hai: Embroidered lawn shirt front, Printed back and sleeves, Dyed trouser, Lawn dupatta. Rang hain ivory aur tea pink, aur print minimal neckline threadwork. Screen pe rang thoda alag lag sakta hai, isi liye hum din ki roshni mein dikhate hain. Price PKR 5,000. Order ya sawal ke liye WhatsApp karein, link bio mein.",
+  "voiceover": "Filter nahi, asal roshni. Ye hai hamara Sample Ivory Embroidered Neckline 3-Piece. Is 3-piece suit mein aata hai: Embroidered lawn shirt front, Printed back and sleeves, Dyed trouser, Lawn dupatta. Rang hain ivory aur tea pink, aur print minimal neckline threadwork. Screen pe rang thoda alag lag sakta hai, isi liye hum din ki roshni mein dikhate hain. Price PKR 5,000. Order ya sawal ke liye WhatsApp karein, link bio mein.",
+  "voiceover_language": "Roman Urdu",
+  "scenes": [
+    {
+      "seconds": "0-3",
+      "visual": "Brand parcel opened by the window, no filter label",
+      "on_screen_text": "No filter. Asal roshni ☀️",
+      "transition": "hard cut"
+    },
+    {
+      "seconds": "3-12",
+      "visual": "Each component lifted out one by one (brand's own photos/video)",
+      "on_screen_text": "3-piece: Embroidered lawn shirt front, Printed back and sleeves, Dyed trouser, Lawn dupatta",
+      "transition": "match cut"
+    },
+    {
+      "seconds": "12-20",
+      "visual": "Macro on print and colours in sunlight",
+      "on_screen_text": "ivory aur tea pink • minimal neckline threadwork",
+      "transition": "slow push-in"
+    },
+    {
+      "seconds": "20-26",
+      "visual": "Fabric draped on shoulder in mirror",
+      "on_screen_text": "Screen pe rang thoda alag ho sakta hai",
+      "transition": "crossfade"
+    },
+    {
+      "seconds": "26-32",
+      "visual": "Price card + WhatsApp icon + logo",
+      "on_screen_text": "PKR 5,000 • WhatsApp karein",
+      "transition": "fade"
+    }
+  ],
+  "on_screen_text": [
+    "No filter. Asal roshni ☀️",
+    "3-piece: Embroidered lawn shirt front, Printed back and sleeves, Dyed trouser, Lawn dupatta",
+    "ivory aur tea pink • minimal neckline threadwork",
+    "Screen pe rang thoda alag ho sakta hai",
+    "PKR 5,000 • WhatsApp karein"
+  ],
+  "caption": "Sample Ivory Embroidered Neckline 3-Piece — shown in natural daylight, no filter ☀️\nIncludes: Embroidered lawn shirt front, Printed back and sleeves, Dyed trouser, Lawn dupatta.\nColours: ivory and tea pink.\nPrice: PKR 5,000.\nScreen colours can vary slightly; message us for more daylight photos.\nOrder on WhatsApp: https://wa.me/92XXXXXXXXXX  |  Website: https://REPLACE_ME",
+  "hashtags": [
+    "#lawn",
+    "#unstitchedlawn",
+    "#pakistanifashion",
+    "#lawnsuits",
+    "#summerlawn",
+    "#3piecesuit",
+    "#lawncollection",
+    "#newarrivals"
+  ],
+  "cta": "WhatsApp us to order or ask for more daylight photos",
+  "publish_time": "20:30",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+  ],
+  "expected_customer_action": "Send a WhatsApp inquiry or visit the product page",
+  "product_sku": "SAMPLE-EMB-004",
+  "trend_used": "Trust is the deciding factor for online lawn buyers"
+}
