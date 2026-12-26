@@ -1,0 +1,20 @@
+{
+  "voiceover": {
+    "status": "not generated: waiting for owner approval of ElevenLabs credits",
+    "voice_brief": "Warm, confident young Pakistani woman, conversational Urdu-English, friendly older-sister tone, medium pace, not salesy",
+    "estimate": {
+      "model": "eleven_multilingual_v2",
+      "characters": 425,
+      "credits_per_take": 425,
+      "takes": 1,
+      "total_credits": 425
+    }
+  },
+  "video": "/home/runner/work/lawn-agency/lawn-agency/Content/2026-12-26/Post-2/video.mp4",
+  "duration_s": 35.5,
+  "resolution": "1080x1920",
+  "has_voiceover": false,
+  "music": "original synthesised ambient pad (no copyright)",
+  "uses_real_product_photos": false,
+  "sample_watermark": true
+}

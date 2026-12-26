@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-26",
+  "trends": {
+    "report_date": "2026-12-26",
+    "trends": [
+      {
+        "name": "Minimal prints with more white space",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers",
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026"
+        ],
+        "observed_date": "2026-12-21",
+        "evidence": "Mentioned in 2 source(s), latest 2026-04-23: Traditional florals redrawn with cleaner layouts and softer contrasts; Cleaner prints with more white space; abstract, nature and subtle geometric motifs",
+        "verified": true,
+        "relevance": "Matches an 'affordable premium' look: refined without heavy embellishment cost.",
+        "content_opportunity": "'Less is more' styling content and close-ups showing print detail and clarity.",
+        "video_concept": "Macro pan across a print in natural light, then the full suit laid flat: 'simple, but not boring'."
+      },
+      {
+        "name": "Restrained neckline embroidery instead of heavy work",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers",
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026"
+        ],
+        "observed_date": "2026-12-21",
+        "evidence": "Mentioned in 2 source(s), latest 2026-04-23: Light embellishment: thin threadwork, minimal neckline embroidery, organza trims, lace; Restrained embroidery on necklines, cuffs, borders; schiffli and chikankari-inspired work",
+        "verified": true,
+        "relevance": "Lets a PKR 5,000 suit feel special without designer pricing.",
+        "content_opportunity": "Show embroidered neckline detail and suggest stitching styles that keep it the focus.",
+        "video_concept": "Slow tilt over neckline embroidery, overlay 'office se dawat tak' styling text."
+      },
+      {
+        "name": "Trust is the deciding factor for online lawn buyers",
+        "source_urls": [
+          "https://tribune.com.pk/story/2597967/online-eid-shopping-proves-risky",
+          "https://www.dawn.com/news/1455041"
+        ],
+        "observed_date": "2026-12-21",
+        "evidence": "Mentioned in 2 source(s), latest 2026-03-17: Shoppers report wrong parcels and delayed deliveries; Local brands described as inconsistent in quality; Complaints about replicas sold using celebrity images",
+        "verified": true,
+        "relevance": "A reseller brand wins by proving what arrives matches what is shown.",
+        "content_opportunity": "Real-light fabric close-ups, full component unboxing, honest note on screen colour differences.",
+        "video_concept": "Unbox a 3-piece on camera: show every piece, the fabric in sunlight and the print alignment."
+      },
+      {
+        "name": "Simpler silhouettes: straight shirts, co-ords, shalwar comeback",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers",
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026"
+        ],
+        "observed_date": "2026-12-21",
+        "evidence": "Mentioned in 2 source(s), latest 2026-04-23: Straight-cut shirts, relaxed tunics, easy-fit trousers; Silhouettes: kaftan cuts, flared frock kurtas, co-ord sets, bell and cuffed sleeves, shalwar comeback",
+        "verified": true,
+        "relevance": "Unstitched buyers decide on stitching; styling ideas help them picture the final outfit.",
+        "content_opportunity": "'Darzi ko kya design dein?' stitching-idea series for each fabric.",
+        "video_concept": "Same fabric shown as 3 stitched sketches/looks: straight shirt, frock kurta, co-ord."
+      },
+      {
+        "name": "Soft pastels as the everyday lawn palette",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers"
+        ],
+        "observed_date": "2026-12-21",
+        "evidence": "Mentioned in 1 source(s), latest 2026-02-13: Pastels named as key favourites: powder blue, mint green, butter yellow, tea pink, ivory",
+        "verified": true,
+        "relevance": "Pastels photograph well in daylight and suit daily wear for students and working women.",
+        "content_opportunity": "Pastel colour-matching education: which dupatta/trouser shade works with each pastel shirt.",
+        "video_concept": "3 pastel shirts, 3 ways to style each: quick cuts in natural window light with colour name captions."
+      }
+    ],
+    "colors": [
+      {
+        "value": "powder blue",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers"
+        ]
+      },
+      {
+        "value": "mint green",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers"
+        ]
+      },
+      {
+        "value": "butter yellow",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers"
+        ]
+      },
+      {
+        "value": "tea pink",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers"
+        ]
+      },
+      {
+        "value": "ivory",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers"
+        ]
+      }
+    ],
+    "prints": [
+      {
+        "value": "clean florals with white space",
+        "source_urls": [
+          "https://iznikfashions.com/blogs/news/lawn-trends-2026-colours-prints-design-direction-for-pakistani-summers",
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026"
+        ]
+      },
+      {
+        "value": "subtle geometric",
+        "source_urls": [
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026"
+        ]
+      },
+      {
+        "value": "chunri / tie-dye",
+        "source_urls": [
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026"
+        ]
+      },
+      {
+        "value": "digital high-saturation prints",
+        "source_urls": [
+          "https://www.alkaramstudio.com/blogs/pages/best-printed-lawn-suits-designs-in-pakistan"
+        ]
+      },
+      {
+        "value": "placement prints / borders",
+        "source_urls": [
+          "https://www.alkaramstudio.com/blogs/pages/best-printed-lawn-suits-designs-in-pakistan"
+        ]
+      }
+    ],
+    "collections": [
+      {
+        "value": "Monochrome black and white line (Noir Blanc 2026)",
+        "source_urls": [
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026"
+        ]
+      }
+    ],
+    "outfit_combinations": [
+      "Pastel printed shirt + plain dyed trouser + contrast dupatta",
+      "Ivory embroidered-neckline shirt + tea pink dupatta",
+      "Chunri dupatta over a solid-colour shirt for a toned-down festive look"
+    ],
+    "hooks": [
+      "'Lawn lene se pehle ye 3 cheezein check karein'",
+      "'Screen pe kuch, ghar pe kuch aur? Dekhiye asal rang'",
+      "'Darzi ko ye design dikhayein'",
+      "'PKR 5,000 se kam mein premium look'"
+    ],
+    "video_formats": [
+      "Natural-light fabric close-up",
+      "Unboxing every piece of a suit",
+      "Styling carousel / 3-ways reel",
+      "Talking-head tips with on-screen text"
+    ],
+    "customer_questions": [
+      {
+        "value": "Will the product match the photos?",
+        "source_urls": [
+          "https://tribune.com.pk/story/2597967/online-eid-shopping-proves-risky",
+          "https://www.dawn.com/news/1455041"
+        ]
+      },
+      {
+        "value": "Is the quality consistent / original?",
+        "source_urls": [
+          "https://tribune.com.pk/story/2597967/online-eid-shopping-proves-risky",
+          "https://www.dawn.com/news/1455041"
+        ]
+      },
+      {
+        "value": "Can I check the parcel before paying (COD)?",
+        "source_urls": [
+          "https://www.dawn.com/news/1455041"
+        ]
+      },
+      {
+        "value": "How do returns or exchanges work?",
+        "source_urls": [
+          "https://www.dawn.com/news/1455041"
+        ]
+      },
+      {
+        "value": "Is the fabric light enough for summer heat?",
+        "source_urls": [
+          "https://www.alkaramstudio.com/blogs/pages/best-printed-lawn-suits-designs-in-pakistan"
+        ]
+      }
+    ],
+    "seasonal_interests": [
+      "Lawn season begins in March; major brands release first volumes in March (gulahmed-2026)."
+    ],
+    "predictions": [
+      "Late December falls in the pre-launch window: winter fabrics still selling, early lawn previews and wishlist content likely to start gaining interest in January-February. This is an inference, not measured data."
+    ],
+    "unavailable_data": [
+      "Instagram, TikTok and Facebook view/engagement counts (not accessible without platform APIs or login)",
+      "Google Trends index values (not fetched in offline mode)",
+      "Pinterest trend data (not fetched in offline mode)"
+    ],
+    "_mode": "offline",
+    "_evidence_file": "data/research_evidence/trends_2026-12-21.json"
+  },
+  "competitors": {
+    "report_date": "2026-12-26",
+    "competitors": [
+      {
+        "brand": "Sapphire",
+        "source_urls": [
+          "https://sapphire-online.com/collections/unstitched-winter",
+          "https://sapphire-online.com/pages/inside-sapphire-styling-studio.html"
+        ],
+        "observations": [
+          {
+            "area": "product_presentation",
+            "observation": "Large unstitched winter range: about 515 listings, mostly 3-piece (500) vs 2-piece (15)",
+            "why_it_works": "Clear, consistent presentation helps buyers decide."
+          },
+          {
+            "area": "product_presentation",
+            "observation": "Most listings are embroidered (about 420) vs printed (about 95)",
+            "why_it_works": "Embroidery signals value in thumbnails."
+          },
+          {
+            "area": "launch_strategy",
+            "observation": "Range grouped into named concepts (Sukoon, Andaaz, Raunak)",
+            "why_it_works": "Named sub-lines give each drop its own story and a reason to post again."
+          },
+          {
+            "area": "product_presentation",
+            "observation": "Product names follow 'pieces + technique + fabric + colour' (e.g. '3 Piece Printed Light Khaddar Suit, Dusty Rose')",
+            "why_it_works": "Consistent naming makes products easy to search and compare."
+          },
+          {
+            "area": "product_presentation",
+            "observation": "No product discount banner seen on this page; shipping-rate banner instead",
+            "why_it_works": "Clear, consistent presentation helps buyers decide."
+          },
+          {
+            "area": "content_marketing",
+            "observation": "Editorial event recap: photo-led storytelling about self-expression and confidence",
+            "why_it_works": "Story-led content sells a feeling before the product."
+          },
+          {
+            "area": "engagement",
+            "observation": "Uses celebrities and creators (Sanam Saeed, Meerub and others) to lend credibility",
+            "why_it_works": "Familiar faces borrow trust and reach."
+          },
+          {
+            "area": "content_marketing",
+            "observation": "Every editorial ends in a 'Shop' link to unstitched and ready-to-wear collections",
+            "why_it_works": "Story-led content sells a feeling before the product."
+          }
+        ]
+      },
+      {
+        "brand": "Gul Ahmed",
+        "source_urls": [
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026",
+          "https://www.brandsynario.com/lifestyle/fashion/gulahmeds-flat-40-off-sale-on-its-winter-collection-is-something-you-cant-miss/"
+        ],
+        "observations": [
+          {
+            "area": "content_marketing",
+            "observation": "Publishes long SEO buying guides ('Lawn Collection 2026: A Complete Guide') with FAQ sections",
+            "why_it_works": "Search guides capture buyers who are already shopping."
+          },
+          {
+            "area": "pricing",
+            "observation": "Explains price tiers openly: entry PKR 2,500-4,500, mid PKR 4,500-9,000",
+            "why_it_works": "Being open about price ranges reduces hesitation."
+          },
+          {
+            "area": "launch_strategy",
+            "observation": "Multiple sub-lines per season (Volume 2, Freesia, Chunri, Noir Blanc)",
+            "why_it_works": "Staggered drops keep the feed fresh across the whole season."
+          },
+          {
+            "area": "product_presentation",
+            "observation": "Season launches in March with later drops through the summer",
+            "why_it_works": "Clear, consistent presentation helps buyers decide."
+          },
+          {
+            "area": "promotions",
+            "observation": "Historic pattern: flat 40% end-of-season winter sale in January, promoted via press and online store",
+            "why_it_works": "Discount events drive spikes but train buyers to wait."
+          }
+        ]
+      },
+      {
+        "brand": "Khaadi",
+        "source_urls": [
+          "https://nainpreet.com/collections/khaadi"
+        ],
+        "observations": [
+          {
+            "area": "launch_strategy",
+            "observation": "Season-named capsule drops ('Velvet Evening ’26', 'Basics: Style Swap ’26', 'New In ’26')",
+            "why_it_works": "Small named capsules create urgency without discounting."
+          },
+          {
+            "area": "product_presentation",
+            "observation": "Mostly stitched pieces in this stockist's range; unstitched is a small share",
+            "why_it_works": "Clear, consistent presentation helps buyers decide."
+          },
+          {
+            "area": "product_presentation",
+            "observation": "Basics positioned as mix-and-match separates (kurtas, pants)",
+            "why_it_works": "Separates widen use cases per purchase."
+          }
+        ]
+      },
+      {
+        "brand": "Alkaram (reference)",
+        "source_urls": [
+          "https://www.alkaramstudio.com/blogs/pages/best-printed-lawn-suits-designs-in-pakistan"
+        ],
+        "observations": [
+          {
+            "area": "content_marketing",
+            "observation": "SEO blog content on print trends and buying tips",
+            "why_it_works": "Search guides capture buyers who are already shopping."
+          },
+          {
+            "area": "promotions",
+            "observation": "Site-wide flat 30-40% sale banners",
+            "why_it_works": "Discount events drive spikes but train buyers to wait."
+          }
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "insight": "Big brands launch in named capsules and volumes rather than one big drop, giving them repeated reasons to post.",
+        "source_urls": [
+          "https://sapphire-online.com/collections/unstitched-winter",
+          "https://sapphire-online.com/pages/inside-sapphire-styling-studio.html",
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026",
+          "https://www.brandsynario.com/lifestyle/fashion/gulahmeds-flat-40-off-sale-on-its-winter-collection-is-something-you-cant-miss/",
+          "https://nainpreet.com/collections/khaadi"
+        ]
+      },
+      {
+        "insight": "Large brands lean on celebrity/editorial storytelling; trust comes from famous faces, not from showing the product unfiltered.",
+        "source_urls": [
+          "https://sapphire-online.com/collections/unstitched-winter",
+          "https://sapphire-online.com/pages/inside-sapphire-styling-studio.html"
+        ]
+      },
+      {
+        "insight": "Discount banners (flat 30-40%) are common; competing on discounts is a race a small reseller cannot win.",
+        "source_urls": [
+          "https://www.gulahmedshop.com/blogs/news/lawn-collection-2026",
+          "https://www.brandsynario.com/lifestyle/fashion/gulahmeds-flat-40-off-sale-on-its-winter-collection-is-something-you-cant-miss/",
+          "https://www.alkaramstudio.com/blogs/pages/best-printed-lawn-suits-designs-in-pakistan"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "Big brands rarely show the unfiltered parcel and every piece in daylight.",
+        "our_move": "Own 'what you see is what arrives': daily no-filter unboxing and fabric-in-sunlight reels."
+      },
+      {
+        "gap": "Celebrity content feels distant for students and housewives on a PKR 5,000 budget.",
+        "our_move": "Relatable real-customer styling (with consent) and 'darzi ko kya design dein' stitching ideas."
+      },
+      {
+        "gap": "Search guides are long blog posts, not short videos.",
+        "our_move": "Turn each buying-guide question into a 20-30s Roman Urdu reel with a searchable caption."
+      },
+      {
+        "gap": "Collections are huge (hundreds of listings), which makes choosing hard.",
+        "our_move": "Curate: 'Top 3 under PKR 5,000 this week' posts that do the choosing for her."
+      }
+    ],
+    "unavailable_metrics": [
+      "Instagram/Facebook/TikTok views, likes, saves and shares for competitor posts (not readable without platform access)",
+      "Competitor sales and conversion (private)",
+      "Reel durations and hooks from the last 30 days (needs Instagram access or a social listening tool)"
+    ],
+    "_mode": "offline"
+  },
+  "customers": {
+    "report_date": "2026-12-26",
+    "personas": [
+      {
+        "name": "Ayesha, university student",
+        "age": "19-23",
+        "situation": "Buys 1-2 suits a season, shops from Instagram on her phone",
+        "wants": "Trendy prints that look premium in photos with friends",
+        "worries": "Getting something different from the picture; wasting pocket money",
+        "budget_pkr": "2,500-3,500",
+        "best_channel": "Instagram Reels + DM / WhatsApp"
+      },
+      {
+        "name": "Sana, working woman",
+        "age": "25-35",
+        "situation": "Needs office-appropriate lawn for 5 days a week",
+        "wants": "Light breathable fabric, decent print, quick ordering",
+        "worries": "Quality consistency, late delivery, stitching ideas",
+        "budget_pkr": "3,500-5,000",
+        "best_channel": "Instagram + website checkout"
+      },
+      {
+        "name": "Farah, homemaker",
+        "age": "30-40",
+        "situation": "Buys for herself and sometimes daughters/mother; prefers COD",
+        "wants": "Value for money, complete 3-piece, durable colours",
+        "worries": "Paying before seeing the parcel; returns",
+        "budget_pkr": "2,500-5,000",
+        "best_channel": "Facebook + WhatsApp"
+      }
+    ],
+    "motivations": [
+      "Premium look within PKR 5,000",
+      "Comfort in heat (light, breathable lawn)",
+      "Being on-trend for events and social photos",
+      "Complete 3-piece value",
+      "Easy ordering (WhatsApp, COD)"
+    ],
+    "objections": [
+      {
+        "objection": "What arrives may not match the photos",
+        "evidence": "Shoppers report wrong parcels and delayed deliveries; Complaints about replicas sold using celebrity images",
+        "source_urls": [
+          "https://tribune.com.pk/story/2597967/online-eid-shopping-proves-risky",
+          "https://www.dawn.com/news/1455041"
+        ]
+      },
+      {
+        "objection": "Quality is inconsistent between orders",
+        "evidence": "Local brands described as inconsistent in quality",
+        "source_urls": [
+          "https://tribune.com.pk/story/2597967/online-eid-shopping-proves-risky"
+        ]
+      },
+      {
+        "objection": "Can't inspect the parcel before paying COD",
+        "evidence": "Couriers collect COD before buyers can inspect",
+        "source_urls": [
+          "https://www.dawn.com/news/1455041"
+        ]
+      },
+      {
+        "objection": "Returns/refunds are slow or unclear",
+        "evidence": "Returns and refunds are slow",
+        "source_urls": [
+          "https://www.dawn.com/news/1455041"
+        ]
+      },
+      {
+        "objection": "Fake reviews and fake discounts",
+        "evidence": "Fake reviews and fake discounts erode trust",
+        "source_urls": [
+          "https://www.dawn.com/news/1455041"
+        ]
+      }
+    ],
+    "content_answers": [
+      {
+        "problem": "Colours look different on screen",
+        "content_idea": "Same suit filmed in sunlight, shade and indoor bulb",
+        "format": "15-20s reel"
+      },
+      {
+        "problem": "Is the price justified?",
+        "content_idea": "Lay out every piece and measure the dupatta/shirt length on camera",
+        "format": "Unboxing reel"
+      },
+      {
+        "problem": "Fabric quality worry",
+        "content_idea": "Macro texture shots + hold-to-light test",
+        "format": "Close-up reel"
+      },
+      {
+        "problem": "COD/inspection worry",
+        "content_idea": "Explain our exact COD and exchange policy (once the owner confirms it)",
+        "format": "Talking-head + text"
+      },
+      {
+        "problem": "Doesn't know how to stitch it",
+        "content_idea": "3 stitching ideas per fabric",
+        "format": "Carousel / reel"
+      }
+    ],
+    "inquiry_summary": {
+      "window_days": 7,
+      "total": 0,
+      "by_category": {},
+      "high_intent": 0
+    },
+    "sources": [
+      "https://tribune.com.pk/story/2597967/online-eid-shopping-proves-risky",
+      "https://www.dawn.com/news/1455041"
+    ],
+    "_note": "Personas are working assumptions from public evidence until real customer data accumulates.",
+    "_mode": "offline"
+  },
+  "sales_plan": {
+    "target_customer": "Value-seeking women 22-40 who want a premium look within PKR 5,000",
+    "product_to_promote": "Sample Ivory Embroidered Neckline 3-Piece",
+    "expected_action": "Send a WhatsApp inquiry or visit the product page",
+    "website_link": "https://REPLACE_ME",
+    "whatsapp_cta": "Assalam o Alaikum! Mujhe Sample Ivory Embroidered Neckline 3-Piece ke baare mein maloomat chahiye."
+  },
+  "elevenlabs_credits_needed": 908,
+  "posts": [
+    {
+      "id": 11,
+      "slot": "post_1",
+      "title": "Lawn lene se pehle ye 3 cheezein check karein",
+      "status": "pending_approval",
+      "blockers": [],
+      "asset_dir": "/home/runner/work/lawn-agency/lawn-agency/Content/2026-12-26/Post-1"
+    },
+    {
+      "id": 12,
+      "slot": "post_2",
+      "title": "Asal roshni mein: Sample Ivory Embroidered Neckline 3-Piece",
+      "status": "pending_approval",
+      "blockers": [
+        "SAMPLE-EMB-004 is SAMPLE data. Replace with a real, owner-verified product",
+        "No real product photos for SAMPLE-EMB-004. Product videos must use the brand's own photos",
+        "No product page link for SAMPLE-EMB-004"
+      ],
+      "asset_dir": "/home/runner/work/lawn-agency/lawn-agency/Content/2026-12-26/Post-2"
+    }
+  ]
+}
