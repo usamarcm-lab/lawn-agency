@@ -1,0 +1,71 @@
+{
+  "post_type": "discovery",
+  "title": "Lawn lene se pehle ye 3 cheezein check karein",
+  "objective": "Reach new women 18-40 with a save-worthy buying guide; grow followers.",
+  "target_audience": "University students and working women buying lawn online for the season",
+  "concept": "Quick buying guide tied to the trend 'Minimal prints with more white space': fabric in daylight, all pieces, print clarity.",
+  "hook": "Online lawn mangwaya aur ghar pe kuch aur nikla? Ye 3 cheezein pehle check karein.",
+  "script": "Online lawn mangwaya aur ghar pe kuch aur nikla? Ye 3 cheezein pehle check karein. Number one: fabric ki photo din ki roshni mein maangein, filter wali nahi. Number two: poochein suit mein kitne pieces hain: shirt, dupatta, trouser, sab. Number three: print saaf hai ya bikhra hua? Is season clean prints aur powder blue, mint green, butter yellow jaise soft colours chal rahe hain. Is video ko save kar lein taake agli shopping pe kaam aaye, aur aisi aur tips ke liye follow karein.",
+  "voiceover": "Online lawn mangwaya aur ghar pe kuch aur nikla? Ye 3 cheezein pehle check karein. Number one: fabric ki photo din ki roshni mein maangein, filter wali nahi. Number two: poochein suit mein kitne pieces hain: shirt, dupatta, trouser, sab. Number three: print saaf hai ya bikhra hua? Is season clean prints aur powder blue, mint green, butter yellow jaise soft colours chal rahe hain. Is video ko save kar lein taake agli shopping pe kaam aaye, aur aisi aur tips ke liye follow karein.",
+  "voiceover_language": "Roman Urdu",
+  "scenes": [
+    {
+      "seconds": "0-3",
+      "visual": "Close-up: hands opening a parcel, then a frown-to-camera reaction",
+      "on_screen_text": "Online lawn ka dhoka? 😩",
+      "transition": "hard cut"
+    },
+    {
+      "seconds": "3-10",
+      "visual": "Fabric held to a sunny window vs same fabric under warm bulb",
+      "on_screen_text": "1. Din ki roshni mein photo",
+      "transition": "whip pan"
+    },
+    {
+      "seconds": "10-18",
+      "visual": "Shirt, dupatta, trouser laid flat one by one",
+      "on_screen_text": "2. Kitne pieces?",
+      "transition": "stop-motion"
+    },
+    {
+      "seconds": "18-26",
+      "visual": "Macro pan over a clean print in powder blue, mint green, butter yellow",
+      "on_screen_text": "3. Print saaf hai?",
+      "transition": "slow zoom"
+    },
+    {
+      "seconds": "26-32",
+      "visual": "Logo end card",
+      "on_screen_text": "Save karein • Follow karein",
+      "transition": "fade"
+    }
+  ],
+  "on_screen_text": [
+    "Online lawn ka dhoka? 😩",
+    "1. Din ki roshni mein photo",
+    "2. Kitne pieces?",
+    "3. Print saaf hai?",
+    "Save karein • Follow karein"
+  ],
+  "caption": "Lawn shopping online? Save this before you order 💾\n1) Daylight fabric photo 2) Count every piece 3) Check the print clarity.\nThis season's soft palette: powder blue, mint green, butter yellow.\nAap online lawn lete waqt sabse pehle kya check karti hain? Comment mein batayein 👇",
+  "hashtags": [
+    "#lawn",
+    "#unstitchedlawn",
+    "#pakistanifashion",
+    "#lawnsuits",
+    "#summerlawn",
+    "#lawnshopping",
+    "#lawntips",
+    "#pakistanistyle"
+  ],
+  "cta": "Save this video and follow for weekly lawn tips",
+  "publish_time": "12:30",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+  ],
+  "expected_customer_action": "Save, comment with their own checklist, follow",
+  "product_sku": null,
+  "trend_used": "Minimal prints with more white space"
+}
